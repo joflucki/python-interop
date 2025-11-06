@@ -1,0 +1,3 @@
+import numpy.typing as npt
+
+def add_vectors(x: npt.ArrayLike, y: npt.ArrayLike) -> npt.NDArray: ...
